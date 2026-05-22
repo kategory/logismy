@@ -53,7 +53,7 @@ samp {
 }
 
 .logismy-home {
-   overflow: hidden;
+   overflow-x: hidden;
    background:
       radial-gradient(circle at center, rgba(227, 6, 19, 0.16), transparent 30rem),
       linear-gradient(135deg, rgba(87, 86, 86, 0.32), transparent 46%),
