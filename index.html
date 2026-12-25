@@ -3,38 +3,121 @@
    <head>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name="description" content="logismy">
+      <meta name="description" content="Logismy – YouTube-Kanal für Software-Demonstrationen sowie Verweise auf Kategory (Sunshine) und Mesharet.">
+      <link rel="icon" href="kategory.svg" type="image/svg+xml">
       <title>Logismy</title>
       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
       <link href="https://kategory.de/kategory.css" rel="stylesheet">
       <link href="logismy.css" rel="stylesheet">
    </head>
    <body>
-      <main class="site-shell logismy-home position-relative p-4 p-md-5 d-flex flex-column">
-         <header class="w-100 d-flex justify-content-between align-items-start">
-            <a class="z-1" href="index.html" aria-label="Zurück zur Startseite">
-               <img class="logismy-logo" src="kategory.svg" alt="kategory">
-            </a>
-            <h1 class="h3 fw-normal m-0">Logismy</h1>
-            <div class="d-none d-md-block" style="width: clamp(7rem, 18vw, 12rem);"></div>
+      <main class="site-shell logismy-home d-flex flex-column p-4 p-md-5">
+         <header class="container">
+            <div class="row justify-content-center">
+               <div class="col-lg-10 col-xl-9 d-flex justify-content-between align-items-center gap-3">
+                  <a href="index.html" aria-label="Logismy Startseite">
+                     <img class="logismy-logo" src="kategory.svg" alt="kategory">
+                  </a>
+                  <div class="text-end">
+                     <div class="d-flex align-items-baseline justify-content-end gap-2">
+                        <span class="logismy-lambda-mark" aria-hidden="true">&lambda;</span>
+                        <h1 class="h2 fw-normal m-0">Logismy</h1>
+                     </div>
+                     <p class="small mb-0 logismy-footer-mark">Denken, Rechnen, Begründen</p>
+                  </div>
+               </div>
+            </div>
          </header>
 
-         <div class="flex-grow-1 d-flex flex-column justify-content-center align-items-center text-center">
-            <div class="lambda-stage" aria-hidden="true">
-               &lambda;
-            </div>
-            <div class="mt-4">
-               <p class="h4 fw-normal mb-0">Denken, Rechnen, Begründen</p>
-               <p class="h4 fw-normal">Lernen zu programmieren</p>
-            </div>
-            <div class="mt-5">
-               <a href="kurs-Python-Non-Techies.html" class="link-light text-decoration-none border-bottom border-danger pb-1">Python für Non-Techies - der Einstieg (Kurs)</a>
-            </div>
-         </div>
+         <section class="container flex-grow-1 d-flex align-items-center py-4 py-md-5">
+            <div class="row justify-content-center w-100 mx-0">
+               <div class="col-lg-10 col-xl-9 px-0">
+                  <div class="row g-4">
+                     <div class="col-12">
+                        <a href="https://www.youtube.com/@logismy" target="_blank" rel="noopener noreferrer" class="logismy-tile-link">
+                           <article class="logismy-tile logismy-tile-featured">
+                              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                 <span class="logismy-kicker">YouTube-Kanal · @logismy</span>
+                                 <span class="logismy-pill logismy-pill-accent">Im Aufbau · Erste Videos folgen</span>
+                              </div>
+                              <div class="d-flex align-items-center gap-3 mb-3">
+                                 <svg class="logismy-yt-icon" viewBox="0 0 28 20" aria-hidden="true">
+                                    <rect x="0" y="0" width="28" height="20" rx="4" fill="#E30613" />
+                                    <polygon points="11,6 11,14 19,10" fill="#FFFFFF" />
+                                 </svg>
+                                 <h2 class="h2 fw-bold mb-0">Logismy auf YouTube</h2>
+                              </div>
+                              <p class="fs-5 logismy-tile-text mb-3">
+                                 Demonstrationen unserer Software wie <strong>Sunshine</strong> und <strong>Mesharet</strong>,
+                                 gesprochene Präsentationen und praxisnahe Einblicke in den Arbeitsalltag. Perspektivisch
+                                 kommen weitere Erklärungen sowie Erfahrungsberichte aus der Praxis hinzu.
+                              </p>
+                              <p class="logismy-tile-note mb-4">
+                                 Der Kanal ist frisch eingerichtet und wird schrittweise mit ersten Demonstrationsvideos befüllt.
+                              </p>
+                              <div class="mt-auto">
+                                 <span class="logismy-cta">Zum YouTube-Kanal @logismy →</span>
+                              </div>
+                           </article>
+                        </a>
+                     </div>
 
-         <div class="position-absolute bottom-0 end-0 p-4 h4 fw-normal">
-            λογισμός
-         </div>
+                     <div class="col-md-6">
+                        <a href="https://kategory.de" target="_blank" rel="noopener noreferrer" class="logismy-tile-link">
+                           <article class="logismy-tile logismy-tile-kategory">
+                              <span class="logismy-kicker logismy-kicker-muted mb-2">kategory.de · Hauptseite</span>
+                              <h2 class="h3 fw-bold mb-3">Kategory &amp; Sunshine</h2>
+                              <p class="logismy-tile-text mb-3">
+                                 Auf <strong>kategory.de</strong> finden Sie <strong>Sunshine</strong>: souveräne
+                                 KI-Transkription und kapitelweise prüfbare Word-Berichte aus mehrstündigen Gesprächen –
+                                 100&nbsp;% lokal auf Ihrem PC, reine EU-KI über Mistral ohne US-Cloud und EU-AI-Act-konform.
+                              </p>
+                              <div class="d-flex flex-wrap gap-2 mb-4">
+                                 <span class="logismy-pill">Sunshine</span>
+                                 <span class="logismy-pill">100&nbsp;% lokal</span>
+                                 <span class="logismy-pill">EU-KI (Mistral)</span>
+                              </div>
+                              <div class="mt-auto">
+                                 <span class="logismy-cta">Zu kategory.de →</span>
+                              </div>
+                           </article>
+                        </a>
+                     </div>
+
+                     <div class="col-md-6">
+                        <a href="https://github.com/kategory/mesharet" target="_blank" rel="noopener noreferrer" class="logismy-tile-link">
+                           <article class="logismy-tile logismy-tile-mesharet">
+                              <span class="logismy-kicker logismy-kicker-blue mb-2">GitHub · Open Source (GPLv3)</span>
+                              <h2 class="h3 fw-bold mb-3">Mesharet <span class="logismy-hebrew" lang="he" dir="rtl">משרת</span></h2>
+                              <p class="logismy-tile-text mb-3">
+                                 Sprechen statt tippen im Power-Mode: das pfeilschnelle Open-Source-Diktierwerkzeug für
+                                 <strong>Windows 11 &amp; Linux (Wayland/GNOME)</strong> in modernem C++23. Schreibt per
+                                 Tastendruck direkt an der Cursor-Position – Audio bleibt ausschließlich im RAM.
+                              </p>
+                              <div class="d-flex flex-wrap gap-2 mb-4">
+                                 <span class="logismy-pill">Windows &amp; Linux</span>
+                                 <span class="logismy-pill">C++23</span>
+                                 <span class="logismy-pill">GPL-3.0+</span>
+                              </div>
+                              <div class="mt-auto">
+                                 <span class="logismy-cta">Zu Mesharet auf GitHub →</span>
+                              </div>
+                           </article>
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <footer class="container">
+            <div class="row justify-content-center">
+               <div class="col-lg-10 col-xl-9 d-flex justify-content-between align-items-center pt-2">
+                  <span class="small logismy-footer-mark">logismy.de</span>
+                  <span class="h5 fw-normal mb-0 logismy-footer-mark">λογισμός</span>
+               </div>
+            </div>
+         </footer>
       </main>
       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
    </body>

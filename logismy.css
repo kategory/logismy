@@ -4,15 +4,16 @@ body {
 }
 
 .logismy-logo {
-   width: clamp(7rem, 18vw, 12rem);
+   width: clamp(5rem, 12vw, 8.5rem);
    height: auto;
+   display: block;
 }
 
 .logismy-home {
    overflow-x: hidden;
    background:
-      radial-gradient(circle at center, rgba(227, 6, 19, 0.16), transparent 30rem),
-      linear-gradient(135deg, rgba(87, 86, 86, 0.32), transparent 46%),
+      radial-gradient(circle at top center, rgba(227, 6, 19, 0.14), transparent 34rem),
+      linear-gradient(135deg, rgba(87, 86, 86, 0.24), transparent 46%),
       var(--kategory-black);
 }
 
@@ -37,4 +38,126 @@ body {
    color: var(--kategory-white);
    opacity: 0.8;
    transform: scale(1.05);
+}
+
+.logismy-lambda-mark {
+   color: var(--kategory-white);
+   font-size: clamp(2.5rem, 5vw, 3.75rem);
+   line-height: 1;
+   text-shadow: 0 0 1.25rem rgba(227, 6, 19, 0.45);
+}
+
+.logismy-kicker {
+   font-family: var(--kategory-mono);
+   font-size: 0.8rem;
+   letter-spacing: 0.08em;
+   text-transform: uppercase;
+   color: var(--kategory-red);
+   font-weight: 700;
+}
+
+.logismy-kicker-blue {
+   color: var(--kategory-dark-blue);
+}
+
+.logismy-kicker-muted {
+   color: rgba(255, 255, 255, 0.72);
+}
+
+.logismy-tile-link {
+   display: block;
+   height: 100%;
+   color: var(--kategory-white);
+   text-decoration: none;
+}
+
+.logismy-tile {
+   height: 100%;
+   background-color: rgba(87, 86, 86, 0.12);
+   border: 1px solid var(--kategory-dark-gray);
+   padding: 1.75rem;
+   display: flex;
+   flex-direction: column;
+   transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logismy-tile-featured {
+   background:
+      linear-gradient(135deg, rgba(227, 6, 19, 0.1), rgba(87, 86, 86, 0.14) 55%, rgba(0, 0, 0, 0.2));
+   border-top: 3px solid var(--kategory-red);
+   padding: 2rem;
+}
+
+.logismy-tile-kategory {
+   border-top: 3px solid var(--kategory-dark-gray);
+}
+
+.logismy-tile-mesharet {
+   border-top: 3px solid var(--kategory-dark-blue);
+}
+
+.logismy-tile-link:hover .logismy-tile,
+.logismy-tile-link:focus-visible .logismy-tile {
+   border-color: var(--kategory-red);
+   background-color: rgba(87, 86, 86, 0.22);
+   transform: translateY(-2px);
+   box-shadow: 0 0.75rem 2rem rgba(227, 6, 19, 0.14);
+}
+
+.logismy-tile-link:focus-visible {
+   outline: 2px solid var(--kategory-red);
+   outline-offset: 3px;
+}
+
+.logismy-tile-text {
+   color: rgba(255, 255, 255, 0.86);
+   line-height: 1.6;
+}
+
+.logismy-tile-note {
+   color: rgba(255, 255, 255, 0.68);
+   font-size: 0.95rem;
+}
+
+.logismy-pill {
+   display: inline-block;
+   font-family: var(--kategory-mono);
+   font-size: 0.78rem;
+   padding: 0.2rem 0.6rem;
+   border: 1px solid var(--kategory-dark-gray);
+   color: rgba(255, 255, 255, 0.85);
+   background-color: rgba(0, 0, 0, 0.35);
+}
+
+.logismy-pill-accent {
+   border-color: var(--kategory-red);
+   color: var(--kategory-white);
+   background-color: rgba(227, 6, 19, 0.16);
+}
+
+.logismy-cta {
+   color: var(--kategory-white);
+   font-weight: 700;
+   border-bottom: 1px solid var(--kategory-red);
+   padding-bottom: 0.15rem;
+   transition: color 0.2s ease;
+}
+
+.logismy-tile-link:hover .logismy-cta {
+   color: var(--kategory-red);
+}
+
+.logismy-yt-icon {
+   width: 2rem;
+   height: 1.45rem;
+   flex-shrink: 0;
+}
+
+.logismy-hebrew {
+   font-weight: 400;
+   color: rgba(255, 255, 255, 0.62);
+}
+
+.logismy-footer-mark {
+   color: rgba(255, 255, 255, 0.65);
 }
