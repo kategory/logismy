@@ -3,6 +3,26 @@ body {
    background: var(--kategory-black);
 }
 
+.logismy-logo {
+   width: clamp(7rem, 18vw, 12rem);
+   height: auto;
+}
+
+.logismy-home {
+   overflow-x: hidden;
+   background:
+      radial-gradient(circle at center, rgba(227, 6, 19, 0.16), transparent 30rem),
+      linear-gradient(135deg, rgba(87, 86, 86, 0.32), transparent 46%),
+      var(--kategory-black);
+}
+
+.lambda-stage {
+   color: var(--kategory-white);
+   font-size: clamp(12rem, 44vw, 34rem);
+   line-height: 1;
+   text-shadow: 0 0 2rem rgba(227, 6, 19, 0.44);
+}
+
 .lambda-nav {
    display: inline-block;
    color: var(--kategory-white);
